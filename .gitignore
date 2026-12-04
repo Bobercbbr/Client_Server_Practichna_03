@@ -1,0 +1,24 @@
+# Build artifacts
+/bin/
+*.exe
+*.test
+
+# Generated PKI material and runtime audit data
+/certs/*.crt
+/certs/*.key
+/certs/*.csr
+/certs/*.srl
+/certs/rogue/
+
+# Runtime audit trail and console logs
+/audit/
+/audit-server*.log
+
+# Local tooling (Mailpit, downloaded archives)
+/.tools/
+
+# Environment secrets
+.env
+
+# Agent/session notes
+AGENTS.md

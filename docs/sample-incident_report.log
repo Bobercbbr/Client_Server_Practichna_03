@@ -1,0 +1,29 @@
+SECURE ALERT GATEWAY - INCIDENT REPORT
+========================================================================
+Incident ID   : INC-20261204-113035-001-3479A471
+Registered at : 2026-12-04T11:30:35+02:00
+Severity      : CRITICAL (КРИТИЧНА АВАРІЯ)
+Alert code    : CRITICAL_ERROR
+Message       : CRITICAL_ERROR: Database connection timeout on node-04
+
+ZERO TRUST IDENTITY
+------------------------------------------------------------------------
+Common Name   : dispatcher-agent-01
+Organization  : Secure Alert Gateway
+Serial number : 03:72:E9:B8:BB:74:91:C0:31:8E:49:13:4D:E6:4A:71:34:79:A4:71
+Issuer        : CN=MyRootCA,O=Secure Alert Lab
+Valid from    : 2026-12-04T09:30:25Z
+Valid until   : 2027-12-04T09:30:25Z (364 days left)
+SHA-256       : B6:EF:3D:A7:82:53:C7:56:1E:FF:04:C2:26:76:EB:F3:5C:61:AB:02:99:3C:0F:E7:61:1C:CF:08:9B:95:62:3A
+Remote addr   : 127.0.0.1:59012
+Transport     : TLS 1.3 / TLS_AES_128_GCM_SHA256
+
+DELIVERY
+------------------------------------------------------------------------
+SMTP status   : SENT
+
+ACTION REQUIRED
+------------------------------------------------------------------------
+1. Перевірити стан вузла, вказаного в повідомленні.
+2. Звірити серійний номер сертифіката з реєстром пристроїв.
+3. Зафіксувати результат усунення в журналі чергового інженера.
